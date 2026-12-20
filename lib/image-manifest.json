@@ -1,0 +1,158 @@
+{
+ "/images/logo.jpg": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   500
+  ],
+  "base": "/images/_opt/logo.d2b86455d7",
+  "stamp": "d2b86455d7"
+ },
+ "/images/og-photo.jpg": {
+  "w": 480,
+  "h": 630,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/og-photo.e9cd37be13",
+  "stamp": "e9cd37be13"
+ },
+ "/images/post-1.jpg": {
+  "w": 720,
+  "h": 1280,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   720
+  ],
+  "base": "/images/_opt/post-1.33319092f5",
+  "stamp": "33319092f5"
+ },
+ "/images/post-2.jpg": {
+  "w": 720,
+  "h": 1280,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   720
+  ],
+  "base": "/images/_opt/post-2.bc59751749",
+  "stamp": "bc59751749"
+ },
+ "/images/post-3.jpg": {
+  "w": 720,
+  "h": 1280,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   720
+  ],
+  "base": "/images/_opt/post-3.f1749a4733",
+  "stamp": "f1749a4733"
+ },
+ "/images/post-4.jpg": {
+  "w": 1179,
+  "h": 2096,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1179
+  ],
+  "base": "/images/_opt/post-4.d0f7117b94",
+  "stamp": "d0f7117b94"
+ },
+ "/images/post-5.jpg": {
+  "w": 720,
+  "h": 1280,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   720
+  ],
+  "base": "/images/_opt/post-5.54b770a08f",
+  "stamp": "54b770a08f"
+ },
+ "/images/post-6.jpg": {
+  "w": 640,
+  "h": 1136,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640
+  ],
+  "base": "/images/_opt/post-6.74331708ae",
+  "stamp": "74331708ae"
+ },
+ "/images/post-7.jpg": {
+  "w": 640,
+  "h": 1136,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640
+  ],
+  "base": "/images/_opt/post-7.0c86155424",
+  "stamp": "0c86155424"
+ },
+ "/images/post-8.jpg": {
+  "w": 1170,
+  "h": 2080,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1170
+  ],
+  "base": "/images/_opt/post-8.dffec68313",
+  "stamp": "dffec68313"
+ },
+ "/images/post-9.jpg": {
+  "w": 720,
+  "h": 1280,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   720
+  ],
+  "base": "/images/_opt/post-9.f076e69913",
+  "stamp": "f076e69913"
+ }
+}
